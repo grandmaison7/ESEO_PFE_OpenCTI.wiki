@@ -1,1 +1,0 @@
-<a href="https://zupimages.net/viewer.php?id=22/38/fj7c.png"><img src="https://zupimages.net/up/22/38/fj7c.png" alt="" /></a>
